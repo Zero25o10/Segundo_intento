@@ -1,0 +1,2 @@
+hola mundo
+no le daba a guardar ya que epretaba ctrl + s en vez de ctrl + g que es como se guarda en block de notas
